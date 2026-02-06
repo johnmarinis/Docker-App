@@ -1,0 +1,33 @@
+html {
+    height: 100vh;
+    background-image: url(/img/bg.jpg);
+    background-position: center center;
+    background-repeat:  no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    overflow-x: hidden; 
+    overflow-y: hidden;
+}
+
+body {
+    color: #ffffff;
+    font-family: 'Avenir', Helvetica, Arial, sans-serif;
+}
+
+.message {
+    font-size: 100px;
+    font-weight: 900;
+}
+
+.table-container {
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    position: absolute;
+    width: 100%;
+}
